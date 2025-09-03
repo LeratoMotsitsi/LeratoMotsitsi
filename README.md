@@ -17,7 +17,7 @@
 
 📫 How to reach me:
 - [GitHub](https://github.com/LeratoMotsitsi)
-
+- [Linkedin](https://linkedin.com/in/lerato-m-026820182/)
 ---
 
 ![Lerato's GitHub Stats](https://github-readme-stats.vercel.app/api?username=LeratoMotsitsi&show_icons=true&theme=default)
